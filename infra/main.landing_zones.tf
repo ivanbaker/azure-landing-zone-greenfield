@@ -35,7 +35,7 @@ locals {
 
 module "workload_landing_zone" {
   source  = "Azure/avm-ptn-alz-sub-vending/azure"
-  version = "0.3.4"
+  version = "0.4.1"
   count   = local.lz.enabled ? 1 : 0
 
   location = local.lz_location
